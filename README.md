@@ -1,5 +1,7 @@
 # Day 10 Lab — Reliability Engineering for Production Agents
 
+👉 **[Xem Final Report của bài lab tại đây](reports/final_report.md)**
+
 Build a production-style reliability layer for an LLM agent gateway. The starter repo provides core architecture, interfaces, tests, and TODO zones — you implement all the reliability logic from scratch.
 
 ## Learning goals
